@@ -1,0 +1,47 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Foundation: Descent Protocol"
+config/description="Fast-paced first-person arena action in a colossal concrete megastructure."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.2", "Forward Plus")
+
+[audio]
+
+buses/default_bus_layout=""
+
+[autoload]
+
+Settings="*res://scripts/autoload/Settings.gd"
+Game="*res://scripts/autoload/Game.gd"
+VFX="*res://scripts/autoload/VFX.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="disabled"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[navigation]
+
+3d/default_cell_size=0.5
+3d/default_cell_height=0.5
+
+[physics]
+
+3d/default_gravity=26.0
+common/physics_ticks_per_second=120
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
